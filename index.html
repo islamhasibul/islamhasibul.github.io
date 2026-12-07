@@ -19,7 +19,7 @@
         <a href="#about">About Me</a>
         <a href="#research">Research</a>
         <a href="#projects">Academic Projects</a>
-        <a href="assets/CV4.pdf" target="_blank" rel="noopener" class="nav-cv">CV</a>
+        <a href="https://drive.google.com/file/d/1UC4yOAxuxBnYgCAfyTE7_asJgVBCqkdT/view?usp=sharing" target="_blank" rel="noopener" class="nav-cv">CV</a>
       </nav>
     </div>
   </header>
@@ -33,32 +33,31 @@
         <p class="subtitle">Prospective PhD Applicant (Fall 2027)</p>
         <p>
           Hi! I am Hasibul, a final-year B.Sc. student in Computer Science &amp; Engineering at
-          <a href="https://www.aiub.edu" target="_blank" rel="noopener">American International University-Bangladesh (AIUB).</a>
-           Expected graduation in January 2027.
+          <a href="https://www.aiub.edu" target="_blank" rel="noopener">American International University-Bangladesh,</a>
+           graduating in January 2027.
         </p>
         <p>
-          I study the intersection of Human-Computer Interaction (HCI), Social Computing
-          and Human-Centered Computing. I am particularly interested in understanding how
-          people interact with intelligent systems and how these technologies can be 
-          designed to be more transparent, responsible and responsive to human needs. 
+          My research asks when an AI system can be trusted and how we can test that. I work on 
+          causal methods for finding the root cause of faults in time-series data, on audits that
+          check whether explanations of medical image classifiers hold up against controls with 
+          known answers, and on how people respond to the alerts and explanations that AI systems
+          give them.
         </p>
           During my undergraduate I work on research projects under <a href="https://orcid.org/0000-0001-5738-1631">DR. M. Firoz Mridha</a> and 
           <a href="https://orcid.org/0000-0002-4468-8260">Md Kishor Morol.</a>
         
-          I am currently looking for opportunities to join a research lab and <b>Apply 
-          for a PhD in Fall 2027.</b>
+          I am applying for a PhD starting in Fall 2027, and I want to studies trustworthy, human-centered AI.</b>
         <p>
           
         </p>
         <div class="interests">
           <h3>Research Interests</h3>
           <ul class="tags">
-            <li>Human-Computer Interaction (HCI)</li>
-            <li>Human-Centered AI</li>
-            <li>Responsible AI</li>
+            <li>Causal AI and Time-Series Analysis</li>
+            <li>Human-Computer Interaction and Human-AI Interaction</li>
+            <li>Human-Centered and Responsible AI</li>
+            <li>Trustworthy and Explainable AI</li>
             <li>Social Computing</li>
-            <li>Explainable AI</li>
-            <li>Computer Vision</li>
           </ul>
         </div>
         <div class="quick-links">
@@ -80,31 +79,48 @@
       <h2>Research</h2>
 
       <article class="paper">
-          <h3>Reducing Notification Fatigue using a Portable Adaptive-Baseline PM2.5 Monitor for Persistently Polluted Cities</h3>
-          <p class="venue"><span class="badge">Preprint</span> Submitted to the 29th International Conference on Computer and Information Technology (ICCIT 2026)</p>
+        <h3>Physics-Aware Root-Cause Localization for Optical Soft Failures: An Identifiability Audit and Evaluation on Public and Calibrated Data</h3>
+        <p class="authors"><strong>Md Hasibul Islam</strong>, et al.</p>
+        <p class="venue"><span class="badge">Under Review manuscript submitted to the 2027 IEEE International Conference on Quantum Photonics,
+            Artificial Intelligence &amp; Networking (QPAIN)</span></p>
+        <div class="pills">
           <p class="summary">
-            A portable ESP32-C3 PM2.5 monitor that alerts only on statistically significant spikes above
-            a sliding personal baseline instead of a fixed threshold. In a two-week field study in Dhaka, this cut
-            alerts from dozens per day to a few, and the alerts that remained were far more meaningful.
+            Public optical datasets turned out to be poor material for causal discovery, so we built MC-RCA, 
+            a small physics-aware method that uses the known optical signal chain to find which quantity 
+            changed first when a lightpath degrades. It reached 0.97 to 1.00 top-1 accuracy, against
+            0.67 to 0.89 for a z-score baseline and 0.37 to 0.85 for five causal-discovery baselines. 
+            It was clearly better than simple baselines when two faults happened at once.
+        </p>
+          <a href="https://drive.google.com/file/d/17depWaKjXpWmEhudv4TJVHxgkAbzYds0/view?usp=sharing" target="_blank" rel="noopener">Paper</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>
+            Soft failures in optical networks wear down a
+            lightpath slowly. After detection, an operator still has to find
+            which monitored quantity changed first. Failure labels are rare,
+            so we study this problem with little labelled data. We first
+            audit two public datasets. One is a simulated soft-failure set
+            with 756 lightpaths. The other is hourly telemetry from a live
+            transport network. Both are poor material for causal structure
+            discovery. Received power, OSNR and BER behave like one
+            signal. Differenced series are almost perfectly correlated. The
+            live data have a strong daily cycle. We then describe MC-
+            RCA, a small method that uses a known optical signal chain.
+            It borrows the idea of intervention recognition from causal root-
+            cause analysis. We test it on held-out lightpaths, on a ground-
+            truth amplifier-chain testbed, and on gain faults injected into
+            real telemetry. On the public dataset, MC-RCA reaches 0.97
+            to 1.00 top-1 accuracy. A z-score baseline reaches 0.67 to 0.89.
+            Five causal-discovery baselines without a physics prior reach
+            0.37 to 0.85. An ablation shows that the gain comes from the
+            physics ordering. The mechanism check mainly gives a fault-type
+            signature (0.95 to 1.00 against 0.61 to 0.67). On the testbed, simple
+            baselines match MC-RCA for single faults. For two simultaneous
+            faults at 1 dB, MC-RCA is clearly better. We state the limits of
+            these results.
           </p>
-          <div class="pills">
-            <a href="assets/notification_Fatigue.pdf" target="_blank" rel="noopener">Paper</a> <a href="assets/hciPoster.jpg" target="_blank" rel="noopener">Poster</a><a href="assets/hci.jpg" target="_blank" rel="noopener">Photo</a>
-          </div>
-          <details>
-            <summary>Abstract</summary>
-            <p>
-              Air pollution is a serious concern, particularly in cities like Dhaka where the air is almost never clean.
-              Monitors with a fixed limit send too many alerts and users stop paying attention, which defeats the purpose.
-              A portable system was built with an ESP32-C3, a PMS7003 and a BME280, soldered onto a perfboard and powered
-              by one 18650 battery. The firmware keeps a sliding history of recent PM2.5 readings and only alerts on a
-              statistically significant spike above the baseline. Alerts go to a smartphone over Bluetooth Low Energy.
-              A React Native app and a Firebase backend were made to show live data and log spike events. One of the
-              authors carried the device for two weeks in Dhaka, the first week in fixed-threshold mode and the second in
-              spike-detection mode. The fixed-threshold mode produced dozens of alerts per day while spike-based mode only
-              generated a few. The spike alerts were found to be considerably more meaningful, suggesting adaptive alerting
-              can reduce alert desensitisation even in a heavily polluted city.
-            </p>
-          </details>
+        </details>
       </article>
 
       <article class="paper">
@@ -137,9 +153,8 @@
           </p>
         </details>
       </article>
-
-
-      <article class="paper">
+      
+<article class="paper">
         <h3>Testing concept-level audits of melanoma classifiers with diffusion counterfactuals and matched positive controls</h3>
         <p class="authors">Md Shohanoor Rahman <strong>Md Hasibul Islam</strong>, Md Kishor Morol</p>
         <p class="venue"><span class="badge">Under revirew in Nature Scientific Reports</span></p>
@@ -174,6 +189,34 @@
         </details>
       </article>
 
+       <article class="paper">
+          <h3>Reducing Notification Fatigue using a Portable Adaptive-Baseline PM2.5 Monitor for Persistently Polluted Cities</h3>
+          <p class="venue"><span class="badge">Preprint</span> Submitted to the 29th International Conference on Computer and Information Technology (ICCIT 2026)</p>
+          <p class="summary">
+            A portable ESP32-C3 PM2.5 monitor that alerts only on statistically significant spikes above
+            a sliding personal baseline instead of a fixed threshold. In a two-week field study in Dhaka, this cut
+            alerts from dozens per day to a few, and the alerts that remained were far more meaningful.
+          </p>
+          <div class="pills">
+            <a href="assets/notification_Fatigue.pdf" target="_blank" rel="noopener">Paper</a> <a href="assets/hciPoster.jpg" target="_blank" rel="noopener">Poster</a><a href="assets/hci.jpg" target="_blank" rel="noopener">Photo</a>
+          </div>
+          <details>
+            <summary>Abstract</summary>
+            <p>
+              Air pollution is a serious concern, particularly in cities like Dhaka where the air is almost never clean.
+              Monitors with a fixed limit send too many alerts and users stop paying attention, which defeats the purpose.
+              A portable system was built with an ESP32-C3, a PMS7003 and a BME280, soldered onto a perfboard and powered
+              by one 18650 battery. The firmware keeps a sliding history of recent PM2.5 readings and only alerts on a
+              statistically significant spike above the baseline. Alerts go to a smartphone over Bluetooth Low Energy.
+              A React Native app and a Firebase backend were made to show live data and log spike events. One of the
+              authors carried the device for two weeks in Dhaka, the first week in fixed-threshold mode and the second in
+              spike-detection mode. The fixed-threshold mode produced dozens of alerts per day while spike-based mode only
+              generated a few. The spike alerts were found to be considerably more meaningful, suggesting adaptive alerting
+              can reduce alert desensitisation even in a heavily polluted city.
+            </p>
+          </details>
+      </article>
+      
       <article class="paper">
         <h3>Federated Deep Learning for Alzheimer's Disease Detection: Strong Internal Performance Does Not Survive a Change of Imaging Source</h3>
         <p class="authors"><strong>Md. Hasibul Islam</strong>, et al.</p>
@@ -260,7 +303,7 @@
           <li>Academic Scholarship at AIUB (60% merit-based)</li>
           <li>AIUB Research and Development Club, General Member (Dec 2023 – present)</li>
           <li>Bangladesh Scouts (2014 – 2018)</li>
-          <li>BD Clean, General Member (2019 – 2021)</li>
+          <li><a href="https://bdclean.org/">BD Clean</a>-Dream to clean Bangladesh [General Member (2019 – 2024)]</li>
         </ul>
       </div>
 
@@ -269,13 +312,13 @@
         <p><strong>Programming:</strong> C, C++, Python, R, Java &nbsp;·&nbsp; <strong>ML:</strong> PyTorch, TensorFlow &nbsp;·&nbsp; <strong>Data:</strong> NumPy, Pandas, Matplotlib, Seaborn, Plotly &nbsp;·&nbsp; <strong>Tools:</strong> Git, LaTeX</p>
       </div>
 
-      <a href="assets/CV4.pdf" target="_blank" rel="noopener" class="btn">View / Download CV </a>
+      <a href="https://drive.google.com/file/d/1UC4yOAxuxBnYgCAfyTE7_asJgVBCqkdT/view?usp=sharing" target="_blank" rel="noopener" class="btn">View / Download CV </a>
     </section>
 
   </main>
 
   <footer class="container footer">
-    <p>&copy; 2026 Md. Hasibul Islam · Last Updated 2 November, 2026</p>
+    <p>&copy; 2026 Md Hasibul Islam · Last Updated November, 2026</p>
   </footer>
 
 </body>
