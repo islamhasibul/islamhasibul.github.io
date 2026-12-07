@@ -112,6 +112,12 @@ main.container {
   border: 1px solid var(--divider);
   box-shadow: 0 8px 20px -8px rgba(17, 24, 39, .2);
 }
+.tags li {
+  background-color: #e6f4ea;
+  color: #137333;
+  padding: 6px 12px;
+  border-radius: 16px;
+}
 
 .interests h3 { font-size: .9rem; margin-top: 1.1rem; }
 
