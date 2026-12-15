@@ -19,7 +19,7 @@
         <a href="#about">About Me</a>
         <a href="#research">Research</a>
         <a href="#projects">Academic Projects</a>
-        <a href="https://drive.google.com/file/d/1zltGzcy9Mfb3MqZ4heodebQZ4wjdcsp6/view?usp=sharing" target="_blank" rel="noopener" class="nav-cv">CV</a>
+        <a href="https://drive.google.com/file/d/1B7M7lnlT2GJoPGzu-j4lsc_LXzR0642k/view?usp=sharing" target="_blank" rel="noopener" class="nav-cv">CV</a>
       </nav>
     </div>
   </header>
@@ -37,11 +37,11 @@
            graduating in January 2027.
         </p>
         <p>
-          My research asks when an AI system can be trusted and how we can test that. I work on 
-          causal methods for finding the root cause of faults in time-series data, on audits that
-          check whether explanations of medical image classifiers hold up against controls with 
-          known answers, and on how people respond to the alerts and explanations that AI systems
-          give them. During my undergraduate I work on research projects under <a href="https://orcid.org/0000-0001-5738-1631">DR. M. Firoz Mridha</a> and 
+          My research asks when an AI system can be trusted and how that trust can be tested. I work on causal methods
+          for finding root causes in time-series data, on audits that check medical image explanations against controls
+          with known answers, and on how people respond to the alerts and explanations AI systems give them. I also 
+          study how to check the plans of autonomous AI agents before they act, so that a sequence of harmless steps 
+          cannot leak sensitive data. During my undergraduate I work on research projects under <a href="https://orcid.org/0000-0001-5738-1631">DR. M. Firoz Mridha</a> and 
           <a href="https://orcid.org/0000-0002-4468-8260">Md Kishor Morol.</a>
         </p>
           Currently, I am applying for a PhD starting in Fall 2027, and I want to studies trustworthy, human-centered AI.</b>
@@ -51,7 +51,7 @@
 <div class="interests">
           <h3>Research Interests</h3>
           <ul class="tags">
-            <li>Causal AI and Time-Series Analysis</li>
+            <li>AI Agent Security &amp; Privacy</li>
             <li>Human-Computer Interaction and Human-AI Interaction</li>
             <li>Human-Centered and Responsible AI</li>
             <li>Trustworthy and Explainable AI</li>
@@ -76,6 +76,111 @@
     <section id="research">
       <h2>Research</h2>
 
+      <article class="paper">
+        <h3>MIME: Multi-Strategy Imbalance Mitigation Engine for Skin Cancer Classification</h3>
+        <p class="venue"><span class="badge badge-pub">Conference</span> 7th International Conference on Trends in Computational and Cognitive Engineering (TCCE 2025), Universiti Teknikal Malaysia Melaka, 12–13 November 2025</p>
+        <p class="summary">
+          A unified framework comparing sampling, loss re-weighting and DC-GAN augmentation for class imbalance on ISIC 2019,
+          built on an EfficientNetV2-S backbone. Generative augmentation raised macro-F1 from 60.42% to 82.84% and
+          squamous cell carcinoma F1 from 11.89% to 53.18%.
+        </p>
+        <div class="pills">
+          <a href="https://books.google.com.bd/books?hl=en&lr=&id=InMdEgAAQBAJ&oi=fnd&pg=PA70&ots=2K0nkjzMUZ&sig=_8SSXA2_z3b-wA6nqt6U7IroKpA&redir_esc=y#v=onepage&q&f=false" target="_blank" rel="noopener">Paper</a> <a href="assets/tcce-certificate.pdf" target="_blank" rel="noopener">Certificate</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>
+            Severe class imbalance is a major obstacle in automated skin lesion diagnosis, where minority classes such as
+            squamous cell carcinoma are often underdetected. We propose MIME, a unified framework that evaluates three
+            complementary strategies: sampling to rebalance the training pool, loss functions to adjust learning priorities,
+            and DC-GAN augmentation to enrich minority cases. Built on an EfficientNetV2-S backbone with custom classifier
+            heads and optional channel attention, the MIME framework provides a controlled setting to assess each method
+            individually and in combination. Experiments on the ISIC 2019 dataset demonstrate that sampling and loss based
+            adjustments yield moderate benefits, but generative augmentation delivers the most substantial improvements.
+            Compared to a linear baseline, accuracy increased from 82.25% to 90.08%, macro F1 increased from 60.42% to
+            82.84%, and SCC F1 improved dramatically from 11.89% to 53.18%. These results highlight the importance of
+            targeted strategies for minority class enhancement, showing that DC-GAN based augmentation can significantly
+            boost sensitivity to aggressive but underrepresented lesions while maintaining strong performance on majority
+            classes. Through a unified and reproducible protocol, MIME provides a practical foundation for developing
+            transparent, more robust, and clinically reliable dermatology AI systems.
+          </p>
+        </details>
+      </article>
+
+      <article class="paper">
+        <h3>Pre-flight oversight: deterministic checking and repair of autonomous agent plans before execution</h3>
+        <p class="authors"><strong>Md Hasibul Islam</strong>, Md Shohanoor Rahman, Dr. Muhammad Firoz Mridha</p>
+        <p class="venue"><span class="badge">In preparation</span> Manuscript is ready to submit for Expert Systems with Applications (ESWA)</p>
+        <p class="summary">
+          I study how to make autonomous AI agents safe before they act. In Pre-Flight Oversight my co-authors 
+          and I check an agent's whole plan for data leaks before any step runs and repair it deterministically,
+          keeping the deliveries the policy allows. Compared with asking a language model to fix the plan, the 
+          repair was safe in every test, ran in milliseconds, and kept more of the permitted work, with a modest margin.
+        </p>
+        <div class="pills">
+          <a href="assets/computer-vision-alzheimers.pdf" target="_blank" rel="noopener">Paper</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>
+            Language-model agents increasingly send mail, share files and call tools
+            for organisations. The danger often lies in a combination of calls: a harmless
+            file read and a harmless email become a leak when the file’s content flows
+            into the email. Per-call checks find such problems late. We study pre-flight
+            oversight, which checks and repairs an agent’s whole plan before anything
+            runs. Each step receives a sensitivity label from an organisational policy,
+            labels propagate along the data flow, and each destination has a clearance.
+            A search then edits the plan graph (removing a step or recipient, cutting
+            an edge, redacting, or splitting a send) until the checker accepts it, keeping
+            as many permitted deliveries as possible. We compare this with language-
+            model repair, with and without checker feedback, on 96 hazardous plans
+            from AgentDojo tasks and synthetic plans of up to six sends, using three
+            open-weight models. Asked once, the models produced accepted plans in
+            45% to 83% of realistic cases; with feedback, 91% to 100%, but the smallest
+            model reached only 52% on the largest synthetic plans. Our search was
+            accepted in every case, ran in about 3 ms against about 2 s per model call,
+            and kept more permitted deliveries than a model with feedback on sharing
+            plans (1.04 against 0.88 per plan, p < 0.01). The gain in work kept is modest;
+            the main benefits are safety relative to the policy, determinism, speed and
+            cost. Plans are model-written; no live agent ran.
+          </p>
+        </details>
+      </article>
+
+      <article class="paper">
+        <h3>Testing concept-level audits of melanoma classifiers with diffusion counterfactuals and matched positive controls</h3>
+        <p class="authors">Md Shohanoor Rahman <strong>Md Hasibul Islam</strong>, Md Kishor Morol</p>
+        <p class="venue"><span class="badge">Under revirew in Nature Scientific Reports</span></p>
+        <p class="summary">
+          Develop a diffusion-based generative model to create counterfactual skin-lesion images by
+          controlling seven clinically meaningful dermoscopic concepts.
+          Evaluate whether melanoma classifiers respond to these concepts as expected using controlled
+          experiments, matched positive controls, and comparisons with existing explainability methods
+          such as TCAV.
+        </p>
+        <div class="pills">
+          <a href="https://arxiv.org/abs/2611.02119" target="_blank" rel="noopener">Paper</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>
+            Concept-based explanations of melanoma classifiers are rarely tested against controls with known
+            targets. We built a counterfactual audit from a diffusion model conditioned on seven 7-point checklist
+            concepts and tested it with such controls. Colour-calibrated start noise reduced colour outliers from
+            78.5-84.8% to 6.6-13.3%. Four of seven knobs were target-dominant but also changed other concepts.
+            Quartile-based positive controls were confounded, and the audit failed its pre-specified rule. It
+            recovered the targets of all 16 controls matched on the generator’s pseudo-labels and of 12 of 12
+            controls labelled by a second evaluator, for three concepts; concept activation vectors recovered fewer
+            (11 of 16). In 18 permuted-label classifiers, significant sweep responses and target rankings also
+            arose, whereas standardised effect margins separated the controls from these null classifiers. The
+            pigmentation sweep raised the melanoma logit in 15 of 15 ISIC 2020 classifiers (+3.12 on average)
+            and 6 of 6 HAM10000 classifiers (+4.01), about four times the null response in scale-free units;
+            the regression effect did not transfer. An exploratory decomposition, evaluated against the controls,
+            suggested that knob cross-talk partly hides vascular responses. Matched controls and null classifiers
+            are practical checks of concept audits.
+          </p>
+        </details>
+      </article>
       <article class="paper">
         <h3>Physics-Aware Root-Cause Localization for Optical Soft Failures: An Identifiability Audit and Evaluation on Public and Calibrated Data</h3>
         <p class="authors"><strong>Md Hasibul Islam</strong>, et al.</p>
@@ -121,71 +226,6 @@
         </details>
       </article>
 
-      <article class="paper">
-        <h3>MIME: Multi-Strategy Imbalance Mitigation Engine for Skin Cancer Classification</h3>
-        <p class="venue"><span class="badge badge-pub">Conference</span> 7th International Conference on Trends in Computational and Cognitive Engineering (TCCE 2025), Universiti Teknikal Malaysia Melaka, 12–13 November 2025</p>
-        <p class="summary">
-          A unified framework comparing sampling, loss re-weighting and DC-GAN augmentation for class imbalance on ISIC 2019,
-          built on an EfficientNetV2-S backbone. Generative augmentation raised macro-F1 from 60.42% to 82.84% and
-          squamous cell carcinoma F1 from 11.89% to 53.18%.
-        </p>
-        <div class="pills">
-          <a href="https://books.google.com.bd/books?hl=en&lr=&id=InMdEgAAQBAJ&oi=fnd&pg=PA70&ots=2K0nkjzMUZ&sig=_8SSXA2_z3b-wA6nqt6U7IroKpA&redir_esc=y#v=onepage&q&f=false" target="_blank" rel="noopener">Paper</a> <a href="assets/tcce-certificate.pdf" target="_blank" rel="noopener">Certificate</a>
-        </div>
-        <details>
-          <summary>Abstract</summary>
-          <p>
-            Severe class imbalance is a major obstacle in automated skin lesion diagnosis, where minority classes such as
-            squamous cell carcinoma are often underdetected. We propose MIME, a unified framework that evaluates three
-            complementary strategies: sampling to rebalance the training pool, loss functions to adjust learning priorities,
-            and DC-GAN augmentation to enrich minority cases. Built on an EfficientNetV2-S backbone with custom classifier
-            heads and optional channel attention, the MIME framework provides a controlled setting to assess each method
-            individually and in combination. Experiments on the ISIC 2019 dataset demonstrate that sampling and loss based
-            adjustments yield moderate benefits, but generative augmentation delivers the most substantial improvements.
-            Compared to a linear baseline, accuracy increased from 82.25% to 90.08%, macro F1 increased from 60.42% to
-            82.84%, and SCC F1 improved dramatically from 11.89% to 53.18%. These results highlight the importance of
-            targeted strategies for minority class enhancement, showing that DC-GAN based augmentation can significantly
-            boost sensitivity to aggressive but underrepresented lesions while maintaining strong performance on majority
-            classes. Through a unified and reproducible protocol, MIME provides a practical foundation for developing
-            transparent, more robust, and clinically reliable dermatology AI systems.
-          </p>
-        </details>
-      </article>
-      
-<article class="paper">
-        <h3>Testing concept-level audits of melanoma classifiers with diffusion counterfactuals and matched positive controls</h3>
-        <p class="authors">Md Shohanoor Rahman <strong>Md Hasibul Islam</strong>, Md Kishor Morol</p>
-        <p class="venue"><span class="badge">Under revirew in Nature Scientific Reports</span></p>
-        <p class="summary">
-          Develop a diffusion-based generative model to create counterfactual skin-lesion images by
-          controlling seven clinically meaningful dermoscopic concepts.
-          Evaluate whether melanoma classifiers respond to these concepts as expected using controlled
-          experiments, matched positive controls, and comparisons with existing explainability methods
-          such as TCAV.
-        </p>
-        <div class="pills">
-          <a href="https://arxiv.org/abs/2611.02119" target="_blank" rel="noopener">Paper</a>
-        </div>
-        <details>
-          <summary>Abstract</summary>
-          <p>
-            Concept-based explanations of melanoma classifiers are rarely tested against controls with known
-            targets. We built a counterfactual audit from a diffusion model conditioned on seven 7-point checklist
-            concepts and tested it with such controls. Colour-calibrated start noise reduced colour outliers from
-            78.5-84.8% to 6.6-13.3%. Four of seven knobs were target-dominant but also changed other concepts.
-            Quartile-based positive controls were confounded, and the audit failed its pre-specified rule. It
-            recovered the targets of all 16 controls matched on the generator’s pseudo-labels and of 12 of 12
-            controls labelled by a second evaluator, for three concepts; concept activation vectors recovered fewer
-            (11 of 16). In 18 permuted-label classifiers, significant sweep responses and target rankings also
-            arose, whereas standardised effect margins separated the controls from these null classifiers. The
-            pigmentation sweep raised the melanoma logit in 15 of 15 ISIC 2020 classifiers (+3.12 on average)
-            and 6 of 6 HAM10000 classifiers (+4.01), about four times the null response in scale-free units;
-            the regression effect did not transfer. An exploratory decomposition, evaluated against the controls,
-            suggested that knob cross-talk partly hides vascular responses. Matched controls and null classifiers
-            are practical checks of concept audits.
-          </p>
-        </details>
-      </article>
 
        <article class="paper">
           <h3>Reducing Notification Fatigue using a Portable Adaptive-Baseline PM2.5 Monitor for Persistently Polluted Cities</h3>
@@ -310,7 +350,7 @@
         <p><strong>Programming:</strong> C, C++, Python, R, Java &nbsp;·&nbsp; <strong>ML:</strong> PyTorch, TensorFlow &nbsp;·&nbsp; <strong>Data:</strong> NumPy, Pandas, Matplotlib, Seaborn, Plotly &nbsp;·&nbsp; <strong>Tools:</strong> Git, LaTeX</p>
       </div>
 
-      <a href="https://drive.google.com/file/d/1zltGzcy9Mfb3MqZ4heodebQZ4wjdcsp6/view?usp=sharing" target="_blank" rel="noopener" class="btn">View / Download CV </a>
+      <a href="https://drive.google.com/file/d/1B7M7lnlT2GJoPGzu-j4lsc_LXzR0642k/view?usp=sharing" target="_blank" rel="noopener" class="btn">View / Download CV </a>
     </section>
 
   </main>
